@@ -6,6 +6,6 @@ for _ in[0]*int(t[0]):
  s='#'*W+'#'.join(t[p+2:p+R+2])+'#'*W;p+=R+2
  a={s.index('S')};e=s.index('E');n=0;v=set()
  while a and e not in a:
-  n+=1;v|=a;a={j+x for j in a for x in(1,-1,W,-W)if s[j+x]!='#'}-v
- o+=str(n if e in a else-1)+'\n'
+  n+=1;v|=a;a={j+x for j in a for x in 1,-1,W,-W if s[j+x]!='#'}-v
+ o+=f'{n if e in a else-1}\n'
 open(E('MAKEFUN_OUTPUT_DIR','/output')+'/'+f[:-3]+'.out','w').write(o)
